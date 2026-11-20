@@ -1,0 +1,6035 @@
+{
+  "schema_version": "1",
+  "corpus": "CHANAKYA-CYOTE-EVAL",
+  "source": "idaholab/Insights",
+  "source_commit": "e248367ea049c4221c73f57dfa18d08225ea1f03",
+  "source_urls": [
+    "https://github.com/idaholab/Insights",
+    "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+    "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+    "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+  ],
+  "license": "MIT License",
+  "license_url": "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE",
+  "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+  "training_corpus": false,
+  "incident_count": 27,
+  "incidents": [
+    {
+      "incident_id": "CYOTE-2",
+      "cyote_case_study_id": 2,
+      "techniques": [
+        "T1210",
+        "T1021",
+        "T1570",
+        "T1489",
+        "T1496",
+        "T1090",
+        "T1485"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-28",
+          "cyote_numeric_technique_id": 57,
+          "cyote_technique_names": [
+            "Exploitation of Remote Services"
+          ],
+          "mapped_attack_id": "T1210"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-30",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-30",
+          "cyote_numeric_technique_id": 61,
+          "cyote_technique_names": [
+            "Execution Through API",
+            "Execution through API"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-30",
+          "cyote_numeric_technique_id": 35,
+          "cyote_technique_names": [
+            "Network Connection Enumeration"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0 H-1",
+          "cyote_numeric_technique_id": 57,
+          "cyote_technique_names": [
+            "Exploitation of Remote Services"
+          ],
+          "mapped_attack_id": "T1210"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-30",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-30",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 77,
+          "cyote_technique_names": [
+            "Modify Program"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2017-04-14T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        }
+      ],
+      "unmapped_technique_names": [
+        "Execution Through API",
+        "Execution through API",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Modify Program",
+        "Network Connection Enumeration",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-3",
+      "cyote_case_study_id": 3,
+      "techniques": [
+        "T1021",
+        "T1078",
+        "T1036",
+        "T1489",
+        "T1485",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-152",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-152",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-152",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-1",
+          "cyote_numeric_technique_id": 35,
+          "cyote_technique_names": [
+            "Network Connection Enumeration"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2020-01-08T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Loss of Productivity and Revenue",
+        "Network Connection Enumeration"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-4",
+      "cyote_case_study_id": 4,
+      "techniques": [
+        "T1133",
+        "T1078",
+        "T1068",
+        "T1090",
+        "T1213",
+        "T1485",
+        "T1489",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-8",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-8",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-8",
+          "cyote_numeric_technique_id": 78,
+          "cyote_technique_names": [
+            "Exploitation for Privilege Escalation"
+          ],
+          "mapped_attack_id": "T1068"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-8",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-8",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-8",
+          "cyote_numeric_technique_id": 10,
+          "cyote_technique_names": [
+            "Data From Information Repositories",
+            "Data from Information Repositories"
+          ],
+          "mapped_attack_id": "T1213"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-8",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2021-04-29T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-5",
+      "cyote_case_study_id": 5,
+      "techniques": [
+        "T1078",
+        "T1133",
+        "T1021",
+        "T1059",
+        "T1036",
+        "T1018",
+        "T1068",
+        "T1070",
+        "T1071",
+        "T1489",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 71,
+          "cyote_technique_names": [
+            "Internet Accessible Device"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-73",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-73",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-73",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-73",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-73",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 61,
+          "cyote_technique_names": [
+            "Execution Through API",
+            "Execution through API"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 59,
+          "cyote_technique_names": [
+            "Detect Operating Mode"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 38,
+          "cyote_technique_names": [
+            "Program Upload"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 37,
+          "cyote_technique_names": [
+            "Program Download"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 78,
+          "cyote_technique_names": [
+            "Exploitation for Privilege Escalation"
+          ],
+          "mapped_attack_id": "T1068"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 64,
+          "cyote_technique_names": [
+            "Hooking"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 18,
+          "cyote_technique_names": [
+            "Exploitation for Evasion"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2017-05-01T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Detect Operating Mode",
+        "Execution Through API",
+        "Execution through API",
+        "Exploitation for Evasion",
+        "Hooking",
+        "Internet Accessible Device",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Program Download",
+        "Program Upload",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-6",
+      "cyote_case_study_id": 6,
+      "techniques": [
+        "T1566",
+        "T1204",
+        "T1059",
+        "T1036",
+        "T1078",
+        "T1133",
+        "T1021",
+        "T1499",
+        "T1489",
+        "T1485"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-579",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-579",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-579",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-579",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-579",
+          "cyote_numeric_technique_id": 35,
+          "cyote_technique_names": [
+            "Network Connection Enumeration"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-579",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-579",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-30",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-30",
+          "cyote_numeric_technique_id": 46,
+          "cyote_technique_names": [
+            "Unauthorized Command Message",
+            "Unauthorized Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-30",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-30",
+          "cyote_numeric_technique_id": 21,
+          "cyote_technique_names": [
+            "Graphical User Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 13,
+          "cyote_technique_names": [
+            "Denial of Conrol",
+            "Denial of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 48,
+          "cyote_technique_names": [
+            "System Firmware"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 4,
+          "cyote_technique_names": [
+            "Block Command Message",
+            "Blocking Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 5,
+          "cyote_technique_names": [
+            "Block Reporting Message",
+            "Blocking Reporting Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 23,
+          "cyote_technique_names": [
+            "Loss of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 14,
+          "cyote_technique_names": [
+            "Denial of Service"
+          ],
+          "mapped_attack_id": "T1499"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2014-05-23T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+30",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Block Command Message",
+        "Block Reporting Message",
+        "Blocking Command Messages",
+        "Blocking Reporting Messages",
+        "Denial of Conrol",
+        "Denial of Control",
+        "Device Restart/Shutdown",
+        "Graphical User Interface",
+        "Loss of Control",
+        "Manipulation of Control",
+        "Modify Parameter",
+        "Network Connection Enumeration",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "System Firmware",
+        "Unauthorized Command Message",
+        "Unauthorized Command Messages"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-7",
+      "cyote_case_study_id": 7,
+      "techniques": [
+        "T1566",
+        "T1204",
+        "T1059",
+        "T1078",
+        "T1090",
+        "T1036",
+        "T1106",
+        "T1489",
+        "T1018",
+        "T1119",
+        "T1499",
+        "T1485"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-318",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-318",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-5",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-5",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-5",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 6,
+          "cyote_technique_names": [
+            "Block Serial COM"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 13,
+          "cyote_technique_names": [
+            "Denial of Conrol",
+            "Denial of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 15,
+          "cyote_technique_names": [
+            "Denial of View",
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 4,
+          "cyote_technique_names": [
+            "Block Command Message",
+            "Blocking Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 5,
+          "cyote_technique_names": [
+            "Block Reporting Message",
+            "Blocking Reporting Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 35,
+          "cyote_technique_names": [
+            "Network Connection Enumeration"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 46,
+          "cyote_technique_names": [
+            "Unauthorized Command Message",
+            "Unauthorized Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 2,
+          "cyote_technique_names": [
+            "Monitor Process State"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 23,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 3,
+          "cyote_technique_names": [
+            "Automated Collection"
+          ],
+          "mapped_attack_id": "T1119"
+        },
+        {
+          "timing_order": 24,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 7,
+          "cyote_technique_names": [
+            "Brute Force I/O"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 25,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 28,
+          "cyote_technique_names": [
+            "Manipulation of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 26,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 1,
+          "cyote_technique_names": [
+            "Activate Firmware Update Mode"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 27,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 14,
+          "cyote_technique_names": [
+            "Denial of Service"
+          ],
+          "mapped_attack_id": "T1499"
+        },
+        {
+          "timing_order": 28,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 29,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 32,
+          "cyote_technique_names": [
+            "Loss of Protection"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 30,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 31,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 23,
+          "cyote_technique_names": [
+            "Loss of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 32,
+          "utc_time": "2016-02-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 25,
+          "cyote_technique_names": [
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Activate Firmware Update Mode",
+        "Block Command Message",
+        "Block Reporting Message",
+        "Blocking Command Messages",
+        "Blocking Reporting Messages",
+        "Brute Force I/O",
+        "Command-Line Interface",
+        "Denial of Conrol",
+        "Denial of Control",
+        "Denial of View",
+        "Device Restart/Shutdown",
+        "Loss of Control",
+        "Loss of Protection",
+        "Loss of View",
+        "Manipulation of Control",
+        "Manipulation of View",
+        "Monitor Process State",
+        "Network Connection Enumeration",
+        "Remote System Information Discovery",
+        "Unauthorized Command Message",
+        "Unauthorized Command Messages"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-8",
+      "cyote_case_study_id": 8,
+      "techniques": [
+        "T1566",
+        "T1189",
+        "T1195",
+        "T1204",
+        "T1059",
+        "T1070",
+        "T1018",
+        "T1119",
+        "T1071",
+        "T1499"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-120",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-120",
+          "cyote_numeric_technique_id": 17,
+          "cyote_technique_names": [
+            "Drive By Compromise",
+            "Drive-By Compromise"
+          ],
+          "mapped_attack_id": "T1189"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-120",
+          "cyote_numeric_technique_id": 54,
+          "cyote_technique_names": [
+            "Supply Chain Compromise"
+          ],
+          "mapped_attack_id": "T1195"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-10",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-10",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-10",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-5",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-5",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-3",
+          "cyote_numeric_technique_id": 52,
+          "cyote_technique_names": [
+            "Point & Tag Identification",
+            "Point and Tag Identification"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-3",
+          "cyote_numeric_technique_id": 3,
+          "cyote_technique_names": [
+            "Automated Collection"
+          ],
+          "mapped_attack_id": "T1119"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-3",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-3",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 14,
+          "cyote_technique_names": [
+            "Denial of Service"
+          ],
+          "mapped_attack_id": "T1499"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+10",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2013-06-29T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+10",
+          "cyote_numeric_technique_id": 13,
+          "cyote_technique_names": [
+            "Denial of Conrol",
+            "Denial of Control"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Denial of Conrol",
+        "Denial of Control",
+        "Modify Parameter",
+        "Point & Tag Identification",
+        "Point and Tag Identification",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-9",
+      "cyote_case_study_id": 9,
+      "techniques": [
+        "T1195",
+        "T1106",
+        "T1570",
+        "T1036",
+        "T1070",
+        "T1018",
+        "T1119",
+        "T1021",
+        "T1078",
+        "T1210",
+        "T1485",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-5",
+          "cyote_numeric_technique_id": 54,
+          "cyote_technique_names": [
+            "Supply Chain Compromise"
+          ],
+          "mapped_attack_id": "T1195"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-7",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-7",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-7",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-7",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-7",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-7",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1",
+          "cyote_numeric_technique_id": 3,
+          "cyote_technique_names": [
+            "Automated Collection"
+          ],
+          "mapped_attack_id": "T1119"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0 H-1",
+          "cyote_numeric_technique_id": 57,
+          "cyote_technique_names": [
+            "Exploitation of Remote Services"
+          ],
+          "mapped_attack_id": "T1210"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 26,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 25,
+          "cyote_technique_names": [
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 27,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 23,
+          "cyote_technique_names": [
+            "Loss of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 28,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 29,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 30,
+          "utc_time": "2017-06-22T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 67,
+          "cyote_technique_names": [
+            "Damage to Property"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Damage to Property",
+        "Device Restart/Shutdown",
+        "Loss of Control",
+        "Loss of Productivity and Revenue",
+        "Loss of View"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-10",
+      "cyote_case_study_id": 10,
+      "techniques": [
+        "T1091",
+        "T1210",
+        "T1021",
+        "T1106",
+        "T1059",
+        "T1489",
+        "T1014",
+        "T1036",
+        "T1071",
+        "T1018",
+        "T1078",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-30",
+          "cyote_numeric_technique_id": 40,
+          "cyote_technique_names": [
+            "Replication Through Removable Media"
+          ],
+          "mapped_attack_id": "T1091"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 57,
+          "cyote_technique_names": [
+            "Exploitation of Remote Services"
+          ],
+          "mapped_attack_id": "T1210"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 43,
+          "cyote_technique_names": [
+            "Rootkit"
+          ],
+          "mapped_attack_id": "T1014"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 5,
+          "cyote_technique_names": [
+            "Block Reporting Message",
+            "Blocking Reporting Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 66,
+          "cyote_technique_names": [
+            "Alarm Suppression"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 77,
+          "cyote_technique_names": [
+            "Modify Program"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-4 M-0",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-3 M-30",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-30",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-30",
+          "cyote_numeric_technique_id": 57,
+          "cyote_technique_names": [
+            "Exploitation of Remote Services"
+          ],
+          "mapped_attack_id": "T1210"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 37,
+          "cyote_technique_names": [
+            "Program Download"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2016-04-24T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        }
+      ],
+      "unmapped_technique_names": [
+        "Alarm Suppression",
+        "Block Reporting Message",
+        "Blocking Reporting Messages",
+        "Loss of Productivity and Revenue",
+        "Manipulation of Control",
+        "Modify Parameter",
+        "Modify Program",
+        "Program Download",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-11",
+      "cyote_case_study_id": 11,
+      "techniques": [
+        "T1195",
+        "T1071",
+        "T1090",
+        "T1059",
+        "T1036",
+        "T1070",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 54,
+          "cyote_technique_names": [
+            "Supply Chain Compromise"
+          ],
+          "mapped_attack_id": "T1195"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 37,
+          "cyote_technique_names": [
+            "Program Download"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 64,
+          "cyote_technique_names": [
+            "Hooking"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-160",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-5",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-5",
+          "cyote_numeric_technique_id": 61,
+          "cyote_technique_names": [
+            "Execution Through API",
+            "Execution through API"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-5",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2020-05-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Execution Through API",
+        "Execution through API",
+        "Hooking",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Program Download",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-12",
+      "cyote_case_study_id": 12,
+      "techniques": [
+        "T1566",
+        "T1204",
+        "T1059",
+        "T1106",
+        "T1036",
+        "T1018",
+        "T1078",
+        "T1021",
+        "T1090",
+        "T1133",
+        "T1070",
+        "T1485"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-180",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 77,
+          "cyote_technique_names": [
+            "Modify Program"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2016-07-30T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Device Restart/Shutdown",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Modify Program",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-13",
+      "cyote_case_study_id": 13,
+      "techniques": [
+        "T1566",
+        "T1204",
+        "T1059",
+        "T1078",
+        "T1213",
+        "T1485",
+        "T1489",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 37,
+          "cyote_technique_names": [
+            "Program Download"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 10,
+          "cyote_technique_names": [
+            "Data From Information Repositories",
+            "Data from Information Repositories"
+          ],
+          "mapped_attack_id": "T1213"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 23,
+          "cyote_technique_names": [
+            "Loss of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2018-12-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 25,
+          "cyote_technique_names": [
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Loss of Control",
+        "Loss of Productivity and Revenue",
+        "Loss of View",
+        "Program Download",
+        "Remote System Information Discovery"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-14",
+      "cyote_case_study_id": 14,
+      "techniques": [
+        "T1190",
+        "T1570",
+        "T1119",
+        "T1566",
+        "T1204",
+        "T1071",
+        "T1078",
+        "T1021",
+        "T1059",
+        "T1070",
+        "T1018",
+        "T1036",
+        "T1213"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 12,
+          "cyote_technique_names": [
+            "Exploit Public Facing Application",
+            "Exploit Public-Facing Application"
+          ],
+          "mapped_attack_id": "T1190"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 3,
+          "cyote_technique_names": [
+            "Automated Collection"
+          ],
+          "mapped_attack_id": "T1119"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 64,
+          "cyote_technique_names": [
+            "Hooking"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 37,
+          "cyote_technique_names": [
+            "Program Download"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 77,
+          "cyote_technique_names": [
+            "Modify Program"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-1096",
+          "cyote_numeric_technique_id": 10,
+          "cyote_technique_names": [
+            "Data From Information Repositories",
+            "Data from Information Repositories"
+          ],
+          "mapped_attack_id": "T1213"
+        },
+        {
+          "timing_order": 23,
+          "utc_time": "2006-11-01T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Hooking",
+        "Modify Parameter",
+        "Modify Program",
+        "Program Download",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-15",
+      "cyote_case_study_id": 15,
+      "techniques": [
+        "T1133",
+        "T1195",
+        "T1204",
+        "T1106",
+        "T1036",
+        "T1489",
+        "T1119",
+        "T1071",
+        "T1570",
+        "T1059",
+        "T1070",
+        "T1078"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-466",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-466",
+          "cyote_numeric_technique_id": 54,
+          "cyote_technique_names": [
+            "Supply Chain Compromise"
+          ],
+          "mapped_attack_id": "T1195"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 61,
+          "cyote_technique_names": [
+            "Execution Through API",
+            "Execution through API"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 77,
+          "cyote_technique_names": [
+            "Modify Program"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 3,
+          "cyote_technique_names": [
+            "Automated Collection"
+          ],
+          "mapped_attack_id": "T1119"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-223",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-10",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2019-09-04T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Execution Through API",
+        "Execution through API",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Modify Program",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-16",
+      "cyote_case_study_id": 16,
+      "techniques": [
+        "T1078",
+        "T1190",
+        "T1499",
+        "T1213",
+        "T1485"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-547",
+          "cyote_numeric_technique_id": 71,
+          "cyote_technique_names": [
+            "Internet Accessible Device"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-547",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-112",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-112",
+          "cyote_numeric_technique_id": 35,
+          "cyote_technique_names": [
+            "Network Connection Enumeration"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-50",
+          "cyote_numeric_technique_id": 12,
+          "cyote_technique_names": [
+            "Exploit Public Facing Application",
+            "Exploit Public-Facing Application"
+          ],
+          "mapped_attack_id": "T1190"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-50",
+          "cyote_numeric_technique_id": 14,
+          "cyote_technique_names": [
+            "Denial of Service"
+          ],
+          "mapped_attack_id": "T1499"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-50",
+          "cyote_numeric_technique_id": 10,
+          "cyote_technique_names": [
+            "Data From Information Repositories",
+            "Data from Information Repositories"
+          ],
+          "mapped_attack_id": "T1213"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-4",
+          "cyote_numeric_technique_id": 33,
+          "cyote_technique_names": [
+            "Modify Alarm Settings"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-4",
+          "cyote_numeric_technique_id": 5,
+          "cyote_technique_names": [
+            "Block Reporting Message",
+            "Blocking Reporting Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-45",
+          "cyote_numeric_technique_id": 46,
+          "cyote_technique_names": [
+            "Unauthorized Command Message",
+            "Unauthorized Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-45",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-45",
+          "cyote_numeric_technique_id": 66,
+          "cyote_technique_names": [
+            "Alarm Suppression"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 67,
+          "cyote_technique_names": [
+            "Damage to Property"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+45",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+53",
+          "cyote_numeric_technique_id": 68,
+          "cyote_technique_names": [
+            "Loss of Safety"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2007-02-05T07:00:00.000Z",
+          "d_notation": "D+20",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Alarm Suppression",
+        "Block Reporting Message",
+        "Blocking Reporting Messages",
+        "Damage to Property",
+        "Internet Accessible Device",
+        "Loss of Productivity and Revenue",
+        "Loss of Safety",
+        "Manipulation of Control",
+        "Modify Alarm Settings",
+        "Network Connection Enumeration",
+        "Unauthorized Command Message",
+        "Unauthorized Command Messages"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-17",
+      "cyote_case_study_id": 17,
+      "techniques": [
+        "T1078",
+        "T1133"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2021-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-5 M-30",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2021-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-5 M-30",
+          "cyote_numeric_technique_id": 71,
+          "cyote_technique_names": [
+            "Internet Accessible Device"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2021-02-05T07:00:00.000Z",
+          "d_notation": "D-0 H-5 M-30",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2021-02-05T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 21,
+          "cyote_technique_names": [
+            "Graphical User Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2021-02-05T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 31,
+          "cyote_technique_names": [
+            "Modify Parameter"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2021-02-05T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Graphical User Interface",
+        "Internet Accessible Device",
+        "Manipulation of Control",
+        "Modify Parameter"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-18",
+      "cyote_case_study_id": 18,
+      "techniques": [
+        "T1566",
+        "T1189",
+        "T1204",
+        "T1078",
+        "T1106",
+        "T1018",
+        "T1119",
+        "T1499",
+        "T1071",
+        "T1070"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-121",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-91",
+          "cyote_numeric_technique_id": 17,
+          "cyote_technique_names": [
+            "Drive By Compromise",
+            "Drive-By Compromise"
+          ],
+          "mapped_attack_id": "T1189"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-91",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 52,
+          "cyote_technique_names": [
+            "Point & Tag Identification",
+            "Point and Tag Identification"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 3,
+          "cyote_technique_names": [
+            "Automated Collection"
+          ],
+          "mapped_attack_id": "T1119"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 14,
+          "cyote_technique_names": [
+            "Denial of Service"
+          ],
+          "mapped_attack_id": "T1499"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-16",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 13,
+          "cyote_technique_names": [
+            "Denial of Conrol",
+            "Denial of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 23,
+          "cyote_technique_names": [
+            "Loss of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 68,
+          "cyote_technique_names": [
+            "Loss of Safety"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 67,
+          "cyote_technique_names": [
+            "Damage to Property"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2014-01-15T07:00:00.000Z",
+          "d_notation": "D-156",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Damage to Property",
+        "Denial of Conrol",
+        "Denial of Control",
+        "Loss of Control",
+        "Loss of Productivity and Revenue",
+        "Loss of Safety",
+        "Modify Parameter",
+        "Point & Tag Identification",
+        "Point and Tag Identification",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-19",
+      "cyote_case_study_id": 19,
+      "techniques": [
+        "T1566",
+        "T1204",
+        "T1059",
+        "T1106",
+        "T1071",
+        "T1036",
+        "T1018",
+        "T1068",
+        "T1078",
+        "T1021",
+        "T1570",
+        "T1090",
+        "T1485",
+        "T1489",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-57",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-57",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-57",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-57",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-57",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-57",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-57",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-52",
+          "cyote_numeric_technique_id": 77,
+          "cyote_technique_names": [
+            "Modify Program"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-52",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-52",
+          "cyote_numeric_technique_id": 35,
+          "cyote_technique_names": [
+            "Network Connection Enumeration"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-52",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-52",
+          "cyote_numeric_technique_id": 78,
+          "cyote_technique_names": [
+            "Exploitation for Privilege Escalation"
+          ],
+          "mapped_attack_id": "T1068"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-44",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-7",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-7",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-7",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-7",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-6",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2021-03-18T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Modify Program",
+        "Network Connection Enumeration",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-20",
+      "cyote_case_study_id": 20,
+      "techniques": [
+        "T1133",
+        "T1078",
+        "T1489",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2019-03-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 55,
+          "cyote_technique_names": [
+            "Transient Cyber Asset"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2019-03-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 71,
+          "cyote_technique_names": [
+            "Internet Accessible Device"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2019-03-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2019-03-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2019-03-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2019-03-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        }
+      ],
+      "unmapped_technique_names": [
+        "Internet Accessible Device",
+        "Transient Cyber Asset"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-21",
+      "cyote_case_study_id": 21,
+      "techniques": [
+        "T1566",
+        "T1189",
+        "T1204",
+        "T1059",
+        "T1071",
+        "T1021",
+        "T1078",
+        "T1570",
+        "T1036",
+        "T1489",
+        "T1106",
+        "T1485"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 17,
+          "cyote_technique_names": [
+            "Drive By Compromise",
+            "Drive-By Compromise"
+          ],
+          "mapped_attack_id": "T1189"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-61",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 28,
+          "cyote_technique_names": [
+            "Manipulation of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2019-09-10T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Device Restart/Shutdown",
+        "Loss of Productivity and Revenue",
+        "Manipulation of View",
+        "Modify Parameter",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-22",
+      "cyote_case_study_id": 22,
+      "techniques": [
+        "T1133",
+        "T1499"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D-20",
+          "cyote_numeric_technique_id": 55,
+          "cyote_technique_names": [
+            "Transient Cyber Asset"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D-20",
+          "cyote_numeric_technique_id": 20,
+          "cyote_technique_names": [
+            "External Remote Services"
+          ],
+          "mapped_attack_id": "T1133"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D-20",
+          "cyote_numeric_technique_id": 41,
+          "cyote_technique_names": [
+            "Rogue Master"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D-20",
+          "cyote_numeric_technique_id": 51,
+          "cyote_technique_names": [
+            "Wireless Compromise"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+37",
+          "cyote_numeric_technique_id": 47,
+          "cyote_technique_names": [
+            "Spoof Reporting Message"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+37",
+          "cyote_numeric_technique_id": 14,
+          "cyote_technique_names": [
+            "Denial of Service"
+          ],
+          "mapped_attack_id": "T1499"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+37",
+          "cyote_numeric_technique_id": 31,
+          "cyote_technique_names": [
+            "Modify Parameter"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+37",
+          "cyote_numeric_technique_id": 13,
+          "cyote_technique_names": [
+            "Denial of Conrol",
+            "Denial of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+37",
+          "cyote_numeric_technique_id": 15,
+          "cyote_technique_names": [
+            "Denial of View",
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+37",
+          "cyote_numeric_technique_id": 25,
+          "cyote_technique_names": [
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+37",
+          "cyote_numeric_technique_id": 46,
+          "cyote_technique_names": [
+            "Unauthorized Command Message",
+            "Unauthorized Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+47",
+          "cyote_numeric_technique_id": 67,
+          "cyote_technique_names": [
+            "Damage to Property"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+75",
+          "cyote_numeric_technique_id": 33,
+          "cyote_technique_names": [
+            "Modify Alarm Settings"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+75",
+          "cyote_numeric_technique_id": 66,
+          "cyote_technique_names": [
+            "Alarm Suppression"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 23,
+          "utc_time": "2000-01-19T07:00:00.000Z",
+          "d_notation": "D+255",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Alarm Suppression",
+        "Damage to Property",
+        "Denial of Conrol",
+        "Denial of Control",
+        "Denial of View",
+        "Loss of Productivity and Revenue",
+        "Loss of View",
+        "Manipulation of Control",
+        "Modify Alarm Settings",
+        "Modify Parameter",
+        "Rogue Master",
+        "Spoof Reporting Message",
+        "Transient Cyber Asset",
+        "Unauthorized Command Message",
+        "Unauthorized Command Messages",
+        "Wireless Compromise"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-23",
+      "cyote_case_study_id": 23,
+      "techniques": [
+        "T1566",
+        "T1204",
+        "T1189",
+        "T1036",
+        "T1059",
+        "T1106",
+        "T1018",
+        "T1071",
+        "T1570",
+        "T1078",
+        "T1489",
+        "T1485",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 17,
+          "cyote_technique_names": [
+            "Drive By Compromise",
+            "Drive-By Compromise"
+          ],
+          "mapped_attack_id": "T1189"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0 H-2 M-0",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2020-09-27T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Command-Line Interface",
+        "Device Restart/Shutdown",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-24",
+      "cyote_case_study_id": 24,
+      "techniques": [
+        "T1570",
+        "T1059",
+        "T1106",
+        "T1018",
+        "T1021",
+        "T1071",
+        "T1078",
+        "T1070",
+        "T1036",
+        "T1489",
+        "T1485",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-51",
+          "cyote_numeric_technique_id": 71,
+          "cyote_technique_names": [
+            "Internet Accessible Device"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-51",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-51",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-51",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-51",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-12",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-8",
+          "cyote_numeric_technique_id": 35,
+          "cyote_technique_names": [
+            "Network Connection Enumeration"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-1 M-8",
+          "cyote_numeric_technique_id": 7,
+          "cyote_technique_names": [
+            "Brute Force I/O"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 23,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 46,
+          "cyote_technique_names": [
+            "Unauthorized Command Message",
+            "Unauthorized Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 24,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+10 ",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 26,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+10 ",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 27,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+10 ",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 28,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+10 ",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 29,
+          "utc_time": "2022-02-17T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+10 ",
+          "cyote_numeric_technique_id": 23,
+          "cyote_technique_names": [
+            "Loss of Control"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Brute Force I/O",
+        "Command-Line Interface",
+        "Device Restart/Shutdown",
+        "Internet Accessible Device",
+        "Loss of Control",
+        "Manipulation of Control",
+        "Modify Parameter",
+        "Network Connection Enumeration",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Unauthorized Command Message",
+        "Unauthorized Command Messages"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-25",
+      "cyote_case_study_id": 25,
+      "techniques": [
+        "T1566",
+        "T1204",
+        "T1059",
+        "T1068",
+        "T1210",
+        "T1106",
+        "T1078",
+        "T1071",
+        "T1090",
+        "T1018",
+        "T1021",
+        "T1036",
+        "T1489",
+        "T1485",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 56,
+          "cyote_technique_names": [
+            "Spearphishing Attachment"
+          ],
+          "mapped_attack_id": "T1566"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 78,
+          "cyote_technique_names": [
+            "Exploitation for Privilege Escalation"
+          ],
+          "mapped_attack_id": "T1068"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 57,
+          "cyote_technique_names": [
+            "Exploitation of Remote Services"
+          ],
+          "mapped_attack_id": "T1210"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 18,
+          "cyote_technique_names": [
+            "Exploitation for Evasion"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-104",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-91",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-90",
+          "cyote_numeric_technique_id": 42,
+          "cyote_technique_names": [
+            "Masquerading"
+          ],
+          "mapped_attack_id": "T1036"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 23,
+          "cyote_technique_names": [
+            "Loss of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 28,
+          "cyote_technique_names": [
+            "Manipulation of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2021-02-15T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Exploitation for Evasion",
+        "Loss of Control",
+        "Loss of Productivity and Revenue",
+        "Manipulation of View",
+        "Modify Parameter",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-26",
+      "cyote_case_study_id": 26,
+      "techniques": [
+        "T1190",
+        "T1068",
+        "T1059",
+        "T1071",
+        "T1090",
+        "T1021",
+        "T1106",
+        "T1018",
+        "T1119",
+        "T1070",
+        "T1489",
+        "T1485",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 12,
+          "cyote_technique_names": [
+            "Exploit Public Facing Application",
+            "Exploit Public-Facing Application"
+          ],
+          "mapped_attack_id": "T1190"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 78,
+          "cyote_technique_names": [
+            "Exploitation for Privilege Escalation"
+          ],
+          "mapped_attack_id": "T1068"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 18,
+          "cyote_technique_names": [
+            "Exploitation for Evasion"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 72,
+          "cyote_technique_names": [
+            "Connection Proxy"
+          ],
+          "mapped_attack_id": "T1090"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 21,
+          "cyote_technique_names": [
+            "Graphical User Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 3,
+          "cyote_technique_names": [
+            "Automated Collection"
+          ],
+          "mapped_attack_id": "T1119"
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 62,
+          "cyote_technique_names": [
+            "Indicator Removal On Host",
+            "Indicator Removal on Host"
+          ],
+          "mapped_attack_id": "T1070"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-15",
+          "cyote_numeric_technique_id": 49,
+          "cyote_technique_names": [
+            "Change Operating Mode"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2021-09-03T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Change Operating Mode",
+        "Command-Line Interface",
+        "Exploitation for Evasion",
+        "Graphical User Interface",
+        "Loss of Productivity and Revenue",
+        "Modify Parameter",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-27",
+      "cyote_case_study_id": 27,
+      "techniques": [
+        "T1021",
+        "T1204",
+        "T1059",
+        "T1106",
+        "T1078",
+        "T1068",
+        "T1014",
+        "T1018",
+        "T1040",
+        "T1570",
+        "T1071",
+        "T1499",
+        "T1485",
+        "T1489",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 53,
+          "cyote_technique_names": [
+            "User Execution"
+          ],
+          "mapped_attack_id": "T1204"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 8,
+          "cyote_technique_names": [
+            "Command-Line Interface"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 49,
+          "cyote_technique_names": [
+            "Change Operating Mode"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 77,
+          "cyote_technique_names": [
+            "Modify Program"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 78,
+          "cyote_technique_names": [
+            "Exploitation for Privilege Escalation"
+          ],
+          "mapped_attack_id": "T1068"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 49,
+          "cyote_technique_names": [
+            "Change Operating Mode"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 10,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 43,
+          "cyote_technique_names": [
+            "Rootkit"
+          ],
+          "mapped_attack_id": "T1014"
+        },
+        {
+          "timing_order": 11,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 12,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 76,
+          "cyote_technique_names": [
+            "Remote System Information Discovery"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 13,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 36,
+          "cyote_technique_names": [
+            "Network Sniffing"
+          ],
+          "mapped_attack_id": "T1040"
+        },
+        {
+          "timing_order": 14,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 50,
+          "cyote_technique_names": [
+            "Valid Accounts"
+          ],
+          "mapped_attack_id": "T1078"
+        },
+        {
+          "timing_order": 15,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 11,
+          "cyote_technique_names": [
+            "Default Credentials"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 16,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 37,
+          "cyote_technique_names": [
+            "Program Download"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 17,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 58,
+          "cyote_technique_names": [
+            "Lateral Tool Transfer"
+          ],
+          "mapped_attack_id": "T1570"
+        },
+        {
+          "timing_order": 18,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 74,
+          "cyote_technique_names": [
+            "Remote Services"
+          ],
+          "mapped_attack_id": "T1021"
+        },
+        {
+          "timing_order": 19,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 52,
+          "cyote_technique_names": [
+            "Point & Tag Identification",
+            "Point and Tag Identification"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 20,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 2,
+          "cyote_technique_names": [
+            "Monitor Process State"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 21,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 38,
+          "cyote_technique_names": [
+            "Program Upload"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 22,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 59,
+          "cyote_technique_names": [
+            "Detect Operating Mode"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 23,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 60,
+          "cyote_technique_names": [
+            "Modify Parameter",
+            "Standard Application Layer Protocal",
+            "Standard Application Layer Protocol"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 24,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 73,
+          "cyote_technique_names": [
+            "Commonly Used Port"
+          ],
+          "mapped_attack_id": "T1071"
+        },
+        {
+          "timing_order": 25,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 14,
+          "cyote_technique_names": [
+            "Denial of Service"
+          ],
+          "mapped_attack_id": "T1499"
+        },
+        {
+          "timing_order": 26,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 9,
+          "cyote_technique_names": [
+            "Data Destruction"
+          ],
+          "mapped_attack_id": "T1485"
+        },
+        {
+          "timing_order": 27,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 69,
+          "cyote_technique_names": [
+            "Service Stop"
+          ],
+          "mapped_attack_id": "T1489"
+        },
+        {
+          "timing_order": 28,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 31,
+          "cyote_technique_names": [
+            "Modify Parameter"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 29,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 46,
+          "cyote_technique_names": [
+            "Unauthorized Command Message",
+            "Unauthorized Command Messages"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 30,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 16,
+          "cyote_technique_names": [
+            "Device Restart/Shutdown"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 31,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 70,
+          "cyote_technique_names": [
+            "Theft Of Operational Information",
+            "Theft of Operational Information"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 32,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 13,
+          "cyote_technique_names": [
+            "Denial of Conrol",
+            "Denial of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 33,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 15,
+          "cyote_technique_names": [
+            "Denial of View",
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 34,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 35,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 24,
+          "cyote_technique_names": [
+            "Loss of Productivity and Revenue"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 36,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 27,
+          "cyote_technique_names": [
+            "Manipulation of Control"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 37,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 67,
+          "cyote_technique_names": [
+            "Damage to Property"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 38,
+          "utc_time": "2022-09-28T07:00:00.000Z",
+          "d_notation": "D-",
+          "cyote_numeric_technique_id": 68,
+          "cyote_technique_names": [
+            "Loss of Safety"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Change Operating Mode",
+        "Command-Line Interface",
+        "Damage to Property",
+        "Default Credentials",
+        "Denial of Conrol",
+        "Denial of Control",
+        "Denial of View",
+        "Detect Operating Mode",
+        "Device Restart/Shutdown",
+        "Loss of Productivity and Revenue",
+        "Loss of Safety",
+        "Loss of View",
+        "Manipulation of Control",
+        "Modify Parameter",
+        "Modify Program",
+        "Monitor Process State",
+        "Point & Tag Identification",
+        "Point and Tag Identification",
+        "Program Download",
+        "Program Upload",
+        "Remote System Information Discovery",
+        "Standard Application Layer Protocal",
+        "Standard Application Layer Protocol",
+        "Theft Of Operational Information",
+        "Theft of Operational Information",
+        "Unauthorized Command Message",
+        "Unauthorized Command Messages"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    },
+    {
+      "incident_id": "CYOTE-28",
+      "cyote_case_study_id": 28,
+      "techniques": [
+        "T1190",
+        "T1195",
+        "T1059",
+        "T1106",
+        "T1068",
+        "T1018",
+        "T1210",
+        "T1496"
+      ],
+      "ordering_evidence": [
+        {
+          "timing_order": 0,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-7 M-50",
+          "cyote_numeric_technique_id": 12,
+          "cyote_technique_names": [
+            "Exploit Public Facing Application",
+            "Exploit Public-Facing Application"
+          ],
+          "mapped_attack_id": "T1190"
+        },
+        {
+          "timing_order": 1,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-7 M-50",
+          "cyote_numeric_technique_id": 54,
+          "cyote_technique_names": [
+            "Supply Chain Compromise"
+          ],
+          "mapped_attack_id": "T1195"
+        },
+        {
+          "timing_order": 2,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-7 M-50",
+          "cyote_numeric_technique_id": 71,
+          "cyote_technique_names": [
+            "Internet Accessible Device"
+          ],
+          "mapped_attack_id": null
+        },
+        {
+          "timing_order": 3,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-7 M-50",
+          "cyote_numeric_technique_id": 45,
+          "cyote_technique_names": [
+            "Scripting"
+          ],
+          "mapped_attack_id": "T1059"
+        },
+        {
+          "timing_order": 4,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-7 M-50",
+          "cyote_numeric_technique_id": 30,
+          "cyote_technique_names": [
+            "Native API"
+          ],
+          "mapped_attack_id": "T1106"
+        },
+        {
+          "timing_order": 5,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-50",
+          "cyote_numeric_technique_id": 78,
+          "cyote_technique_names": [
+            "Exploitation for Privilege Escalation"
+          ],
+          "mapped_attack_id": "T1068"
+        },
+        {
+          "timing_order": 6,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-50",
+          "cyote_numeric_technique_id": 39,
+          "cyote_technique_names": [
+            "Remote System Discovery"
+          ],
+          "mapped_attack_id": "T1018"
+        },
+        {
+          "timing_order": 7,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M-50",
+          "cyote_numeric_technique_id": 57,
+          "cyote_technique_names": [
+            "Exploitation of Remote Services"
+          ],
+          "mapped_attack_id": "T1210"
+        },
+        {
+          "timing_order": 8,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0",
+          "cyote_numeric_technique_id": 22,
+          "cyote_technique_names": [
+            "Loss of Availability"
+          ],
+          "mapped_attack_id": "T1496"
+        },
+        {
+          "timing_order": 9,
+          "utc_time": "2002-02-28T07:00:00.000Z",
+          "d_notation": "D-0 H-0 M+23",
+          "cyote_numeric_technique_id": 25,
+          "cyote_technique_names": [
+            "Loss of View"
+          ],
+          "mapped_attack_id": null
+        }
+      ],
+      "unmapped_technique_names": [
+        "Internet Accessible Device",
+        "Loss of View"
+      ],
+      "provenance": {
+        "provenance_class": "PUBLIC_INCIDENT_RECONSTRUCTION",
+        "claims_raw_telemetry": false,
+        "claims_observed_intrusion_timeline": true,
+        "ordering_source": "CyOTE public timing reconstruction",
+        "source_urls": [
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/api/store/report_techniques_timing.json",
+          "https://github.com/idaholab/Insights/blob/e248367ea049c4221c73f57dfa18d08225ea1f03/LICENSE"
+        ],
+        "notes": "Publicly documented incident reconstruction, not raw telemetry."
+      }
+    }
+  ]
+}

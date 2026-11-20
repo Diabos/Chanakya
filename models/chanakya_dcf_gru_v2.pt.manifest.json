@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "476c609cbc3c9ce3327f312f2572e1f06eaf94a7ac7b4a80e35fc08b815fc5d5",
+  "checkpoint_file": "chanakya_dcf_gru_v2.pt",
+  "created_at": "2026-11-01T14:49:23Z",
+  "split_name": "CHANAKYA-SYN V2 family-held-out (impact)",
+  "dataset_hash": "cc24bfe62df4fe3fd8f4d4f17c14895372b49098eebef02796018716d4fd5270",
+  "dataset_size": 3604,
+  "model_config": {
+    "num_techniques": 175,
+    "embedding_dim": 64,
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "num_defenses": 12,
+    "defense_dim": 16,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "max_seq_length": 20,
+    "epochs": 3,
+    "architecture": "gru",
+    "num_heads": 4,
+    "feedforward_dim": null,
+    "checkpoint_version": 2,
+    "preprocessing_version": "right_pad_packed_v2"
+  }
+}

@@ -1,0 +1,39 @@
+# CHANAKYA pinned dependencies for reproducible builds
+# Generated from requirements.txt with exact versions
+# Install with: pip install -r requirements.lock
+
+# Core ML dependencies
+torch==2.13.0
+numpy==2.4.6
+scikit-learn==1.9.1
+pandas==3.0.5
+
+# LLM client dependencies
+requests==2.34.2
+httpx==0.28.1
+sseclient-py==1.9.0
+
+# CLI
+rich==15.0.0
+prompt-toolkit==3.0.52
+click==8.4.2
+
+# Configuration
+python-dotenv==1.2.3
+pydantic==2.13.4
+
+# Data / Knowledge
+rapidfuzz==3.14.6
+
+# Testing
+pytest==9.1.1
+pytest-asyncio==1.4.0
+pytest-cov==7.1.0
+
+# Logging / Security
+structlog==26.1.0
+
+# Utilities
+uuid6==2025.0.1
+orjson==3.12.0
+tabulate==0.10.0

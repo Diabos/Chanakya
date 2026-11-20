@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "7d018d33c9b9f671723df236adf375c4e1f3d3454b9b972a4e657198d9a4dc40",
+  "checkpoint_file": "chanakya_dcf_playbook_held_out.pt",
+  "created_at": "2026-10-02T16:02:28Z",
+  "model_version": "1.0",
+  "architecture": "ChanakyaDCFModel",
+  "dataset_hash": "unknown",
+  "training_seed": 42
+}

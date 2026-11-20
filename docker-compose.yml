@@ -1,0 +1,92 @@
+# INFERENCE IS THE DEFAULT. `docker compose up` starts the analyst interface and
+# the local LLM only; it never trains.
+#
+# Training is opt-in and lives behind a compose profile so it cannot be reached
+# by accident:
+#
+#   docker compose run --rm trainer          # train on the host-mounted volumes
+#
+# The trainer uses the same image, but with a training entrypoint. Nothing in the
+# default `up` path invokes it.
+
+services:
+  chanakya:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: chanakya-cli
+    stdin_open: true
+    tty: true
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=qwen3:8b
+      - CHANAKYA_MODEL_PATH=/app/models/chanakya_dcf.pt
+      - CHANAKYA_DATA_PATH=/app/data
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    depends_on:
+      ollama-pull:
+        condition: service_completed_successfully
+    networks:
+      - chanakya-net
+
+  # Opt-in training service. Not started by `docker compose up`.
+  trainer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: chanakya-trainer
+    profiles: ["training"]
+    entrypoint: ["python", "train.py"]
+    command: ["--epochs", "15"]
+    environment:
+      - CHANAKYA_DATA_PATH=/app/data
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    networks:
+      - chanakya-net
+
+  ollama:
+    image: ollama/ollama:0.5.12
+    container_name: chanakya-ollama
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+    networks:
+      - chanakya-net
+
+  ollama-pull:
+    image: ollama/ollama:0.5.12
+    container_name: chanakya-ollama-pull
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    entrypoint: ["sh", "-c", "echo 'Checking and pulling qwen3:8b...' && ollama pull qwen3:8b && echo 'Model qwen3:8b ready.'"]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    networks:
+      - chanakya-net
+
+networks:
+  chanakya-net:
+    driver: bridge
+
+volumes:
+  ollama-models:
+

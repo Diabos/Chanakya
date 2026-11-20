@@ -1,0 +1,44 @@
+# Keep the deployment image lean and reproducible.
+#
+# The image is inference-only: it loads a pre-trained checkpoint and never
+# trains. Everything required for TRAINING is therefore excluded here as well,
+# so a training dependency can never be pulled in by accident.
+
+# Version control and editor state
+.git
+.gitignore
+.github
+.vscode
+.idea
+*.swp
+.DS_Store
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Large research-only assets. Rebuild with:
+#   python experiments/run_all.py --stage datasets
+data/raw/
+*.pt.tmp
+
+# Local state and secrets
+.env
+*.log
+logs/
+incident_state*.json
+probe_*.py
+
+# Documentation that is not needed at runtime
+*.md
+!README.md
+
+# Tests and experiment scratch output
+tests/
+.ipynb_checkpoints/
